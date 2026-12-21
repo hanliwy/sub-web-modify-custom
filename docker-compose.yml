@@ -1,0 +1,9 @@
+services:
+  subweb:
+    build:
+      context: .
+    image: subweb-custom:latest
+    container_name: subweb
+    restart: unless-stopped
+    ports:
+      - "18080:80"
