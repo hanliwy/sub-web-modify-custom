@@ -11,8 +11,8 @@
 - 自定义 ACL4SSR 规则包含香港、日本、美国、狮城和其他节点分组
 - `♻️ 自动选择` 对这些地区组自动测速
 - 提供香港、日本、美国、狮城的具体节点手动选择组
-- 提供 `🐙 GitHub` 和 `🔎 Google` 策略组
-- GitHub 和 Google 的域名规则分别指向对应策略组
+- 提供 `🐙 GitHub` 策略组
+- GitHub 域名规则指向对应策略组
 
 ## Ubuntu 24.04 部署
 
@@ -107,7 +107,7 @@ docker compose up -d --build
 https://raw.githubusercontent.com/hanliwy/ACL4SSR/main/Clash/config/ACL4SSR_Online_Full_Custom.ini
 ```
 
-规则仓库中的 `GitHub.list` 和 `Google.list` 分别提供 GitHub、Google 域名规则。
+规则仓库中的 `GitHub.list` 提供 GitHub 域名规则。
 
 ## 目录说明
 
